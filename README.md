@@ -14,14 +14,5 @@ A Python-based web application that finds the shortest route between selected lo
 - HTML, CSS and JavaScript
 - Graphs and Priority Queues
 
-# Run Locally
-
-git clone https://github.com/shrutikamane26/drone-route-finding.git
-cd drone-route-finding
-pip install flask
-python app.py
-
-Open http://127.0.0.1:5000/ in your browser.
-
 # Note
 This project uses predefined locations, distances and sample weather data. It demonstrates graph-based shortest-path planning in a simplified drone delivery scenario.
